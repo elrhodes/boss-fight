@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"
+        defer></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@latest/css/materialdesignicons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>Boss Fight</nav>
+
+    <main class="container-fluid">
+
+        <div class="row justify-content-center gap-1">
+            <div class="col-md-5 border">
+                <p>hero 🦸‍♀️</p>
+                <span id="Wonder-health">hp</span>
+                <span>Gold</span>
+                <span>lvl</span>
+            </div>
+
+            <div class="col-md-5 border">
+                <p>hero 🦸‍♂️</p>
+                <span>hp</span>
+                <span id="Villain-health">hp</span>
+                <span>Gold</span>
+                <span>lvl</span>
+            </div>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-md-4 border">
+                <h4>Boss</h4>
+                <span onclick="attackMonster()">👹</span>
+                <span id="boss-health"></span>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
